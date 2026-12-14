@@ -12,8 +12,9 @@
 | SNo. |      Name       |   Institute   |
 | :--: | :-------------: | :-----------: |
 |  1   |   Adithya M S   | NMAMIT, Nitte |
-|  2   |     Akshaya     |     NITK      |
-|  3   | Anusha B Salian |     NITK      |
+|  2   |     Vismaya M Kumar     |     NITK      |
+|  3   |     Akshaya     |     NITK      |
+|  4   | Anusha B Salian |     NITK      |
 
 ### Content Developers:
 
