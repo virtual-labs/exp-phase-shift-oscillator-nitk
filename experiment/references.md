@@ -18,6 +18,7 @@
     <li>Adithya M S | NMAMIT, Nitte</li>
     <li>Sibeesh P.P | NITK</li>
     <li>Harsh Sahiwale | NITK</li>
+    <li>Vismaya M Kumar | NITK</li>
     <li>Akshaya | NITK</li>
     <li>Anusha B Salian | NITK</li>
   </ul></td>
